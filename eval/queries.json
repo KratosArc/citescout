@@ -1,0 +1,14 @@
+[
+  {"id": "q01", "query": "Impact of LoRA on LLM fine-tuning cost"},
+  {"id": "q02", "query": "RAG vs fine-tuning: when to use which"},
+  {"id": "q03", "query": "Differences between FAISS and Chroma vector databases"},
+  {"id": "q04", "query": "Causes and mitigation of hallucination in large language models"},
+  {"id": "q05", "query": "LangGraph vs LangChain agents: pros and cons"},
+  {"id": "q06", "query": "Impact of quantization on LLM accuracy and speed"},
+  {"id": "q07", "query": "How chunking strategy affects RAG quality"},
+  {"id": "q08", "query": "Limitations of LLM-as-a-judge evaluation"},
+  {"id": "q09", "query": "Transformers vs state space models like Mamba"},
+  {"id": "q10", "query": "Health benefits and risks of intermittent fasting"},
+  {"id": "q11", "query": "Effects of remote work on employee productivity"},
+  {"id": "q12", "query": "Climate change impact on apple production"}
+]
