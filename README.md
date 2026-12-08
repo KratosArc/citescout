@@ -4,7 +4,7 @@
 
 An autonomous research agent. Give it a question and it plans sub-questions, searches the web, reads the pages, critiques its own coverage, writes a **citation-backed report**, and then **verifies each key claim against the text of the sources it cited**.
 
-**Live demo:** https://YOUR-SERVICE.onrender.com *(free tier: the first load after idle can take about a minute, and the sidebar has a "View sample report" button that needs no API call)*
+**Live demo:** https://citescout.onrender.com *(free tier: the first load after idle can take about a minute, and the sidebar has a "View sample report" button that needs no API call)*
 
 ## Why this exists
 
